@@ -1,0 +1,145 @@
+.hero__title {
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 157%;
+    color: #01996D;
+    letter-spacing: 0%;
+    width: 570px;
+}
+
+.hero__title1 {
+    margin-bottom: 20px;
+}
+
+.hero__text {
+    font-family: "gidole";
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #424242;
+    width: 650px;
+}
+
+.hero__text1 {
+    font-family: "gidole";
+    font-weight: 500;
+    font-size: 20px;
+    margin-bottom: 20px;
+    line-height: 150%;
+    color: #424242;
+    letter-spacing: 0%;
+}
+
+.hero__item {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+@keyframes abc {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-40px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes pul {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(40px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.hero__item1 {
+    width: 350px;
+    text-align: center;
+    /* margin-right: 30px; */
+    animation: abc 4s ease-in-out infinite;
+}
+
+.hero__item2 {
+    width: 350px;
+    text-align: center;
+    animation: abc 4s ease-in-out infinite;
+}
+
+.hero__list {
+    display: flex;
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    justify-content: space-between;
+}
+
+.hero__img {
+    width: 340px;
+}
+
+.section {
+    background: #245852;
+    height: 500px;
+    margin-bottom: 100px;
+}
+
+.section__title {
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 157%;
+    letter-spacing: 0%;
+    color: white;
+}
+
+.section__text {
+    font-family: "gidole";
+    font-weight: 600;
+    font-size: 21px;
+    line-height: 157%;
+    color: white;
+    margin-top: 30px;
+    letter-spacing: 0%;
+}
+
+.section__btn {
+    font-family: "gidole";
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    background: #01996D;
+    transition: 0.5s ease-in-out;
+    padding: 10px 25px;
+    margin-top: 40px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+
+}
+.section__btn:hover{
+    background: #00ca91;
+}
+.section__list{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.section__img{
+    margin-top: 50px;
+    width: 550px;
+}

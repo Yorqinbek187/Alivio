@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "why": "Nima uchun Alivio",
+    "solutions": "Yechimlar",
+    "community": "Hamjamiyat",
+    "pricing": "Narxlar"
+  },
+  "buttons": {
+    "signIn": "Kirish",
+    "startTrial": "Sinovni boshlash"
+  },
+  "main": {
+    "Be": "Xabardor bo‘ling.",
+    "E": "Har bir inson stressni turlicha his qiladi. Alivio sizga shaxsiy kundalik tajribasi orqali stressni yengishga yordam beradi.",
+    "F": "O‘z yo‘lingizni toping"
+  },
+  "hero": {
+    "U": "Stressni 3 bosqichda tushuning va bartaraf eting",
+    "AAA": "Alivio tashvish, haddan tashqari zo‘riqish, g‘amginlik yoki g‘azab kabi turli holatlar uchun ko‘plab kundaliklarni taklif etadi. Bu sizga his-tuyg‘ularingizni anglash va stressni qanday boshqarishni o‘rganishga yordam beradi."
+  },
+   "heroSteps": {
+    "step1Title": "Shaxsiylashtiring",
+    "step1Text": "O‘zingizni qanday ifodalashingiz, sizga nima stress berishi va qaysi soha muhimligi haqida qisqa so‘rovnomaga javob bering.",
+    "step2Title": "Yozing va tushuning",
+    "step2Text": "Yozing, chizing, o‘ylang va tushuning. Alivio sizni yo‘naltiradi va stressni boshqarishga yordam beradi.",
+    "step3Title": "Alivio!",
+    "step3Text": "Endi siz stressni anglaysiz va uni boshqarish yo‘liga egasiz. Nima kutyapsiz? Bugunoq Alivio bilan boshlang!"
+  },
+  "section": {
+    "title": "Kaylaning muvaffaqiyat hikoyasini eshiting",
+    "text": "Alivio haqiqiy foydalanuvchi hayotida qanday ishlashini ko‘ring.",
+    "button": "Boshlaymiz"
+  },
+  "footerFigure": {
+    "title": "Siz stressingizni aytasiz, biz kundalik yaratamiz",
+    "text": "Har bir inson stressni turlicha his qiladi. Alivio sizga shaxsiy kundalik orqali stressni yengishga yordam beradi.",
+    "button": "O‘z yo‘lingizni toping"
+  }
+}

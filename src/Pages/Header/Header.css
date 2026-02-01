@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Arima:wght@100..700&family=Fredoka:wght@300..700&family=Gidole&family=Goldman:wght@400;700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Pacifico&family=Play:wght@400;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgb(153, 153, 153);
+    background: rgba(223, 223, 223, 0.6);
+    backdrop-filter: blur(8px);
+}
+
+.header__link {
+    font-family: "Lato";
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    /* margin-right: -10px; */
+    color: #292929;
+    transition: 0.5s ease-in-out;
+}
+
+.header__link:hover {
+    transform: translateY(-3px);
+    color: black;
+}
+
+.header__btn {
+    padding: 10px 25px;
+    border-radius: 5px;
+    transition: 0.5s ease-in-out;
+    background: #dfdfdf;
+    color: black;
+    margin-left: 20px;
+    margin-right: 15px;
+    font-size: 18px;
+    font-family: "Lato";
+
+}
+
+.header__btn1 {
+    padding: 10px 25px;
+    transition: 0.5s ease-in-out;
+    border-radius: 5px;
+    background: #01996D;
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    font-family: "Lato";
+}
+
+.header__btn:hover {
+    background: #01996D;
+    color: white;
+}
+
+.header__btn1:hover {
+    background: #00c18a;
+}
+
+.heade__list{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.header__item1 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+select {
+    background: #06b986;
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    color: white;
+}
+
+/* ====================MAIN======================= */
+
+.main {
+    background-image: url("./imgs1/chorchoq.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin-top: 80px;
+    width: 1200px;
+    height: 600px;
+}
+
+.main__title {
+    margin-top: 130px;
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 65px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #01996D;
+    margin-left: 100px;
+    margin-bottom: 30px;
+    width: 440px;
+}
+
+.main__text {
+    font-family: "Lato";
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 157%;
+    margin-bottom: 20px;
+    width: 420px;
+    letter-spacing: 0%;
+    margin-left: 100px;
+    color: #484848;
+}
+.main__btn{
+    background: #01996D;
+    border-radius: 5px;
+    transition: 0.5s ease-in-out;
+    padding: 15px 45px;
+    color: white;
+    /* margin-bottom: 100px; */
+    margin-left: 100px;
+    font-family: "Lato";
+}
+.main__btn:hover{
+    background: #01c48d;
+    transform: translateY(-5px);
+}

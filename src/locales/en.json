@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "why": "Why Alivio",
+    "solutions": "Solutions",
+    "community": "Community",
+    "pricing": "Pricing"
+  },
+  "buttons": {
+    "signIn": "Sign in",
+    "startTrial": "Start Trial"
+  },
+  "main": {
+    "Be": "Be aware, Manage well.",
+    "E": "Everyone experiences stress in different ways.Let Alivio guide you, in a personalized journal experience, to overcome your stress.",
+    "F": "Find Your Way"
+  },
+  "hero": {
+    "U": "Understand & Release the stress in 3 steps",
+    "AAA": "Alivio offers as many journals it takes, tackling different areas such as anxiety, overwhelmedness, sadness, or anger, and a variety of personal causes, to help you become aware of your emotions, and guide you in how to manage stress."
+  },
+  "heroSteps": {
+    "step1Title": "Personalize",
+    "step1Text": "Answer a quick survey about how you express yourself, what causes you stress, and which area you would like to focus on.",
+    "step2Title": "Write & Understand",
+    "step2Text": "Write, draw, reflect, and understand. Alivio will guide you through prompts and help you manage your stress.",
+    "step3Title": "Alivio!",
+    "step3Text": "Now you are aware and have a way to manage and overcome your stress. What are you waiting for? Start Alivio today!"
+  },
+  "section": {
+    "title": "Let's hear about Kayla's success story",
+    "text": "See how well Alivio works in a real customer’s life.",
+    "button": "Let’s get started"
+  },
+  "footerFigure": {
+    "title": "You tell us your stress, we make your diary",
+    "text": "Everyone experiences stress in different ways. Let Alivio guide you through a personalized journal experience to overcome it.",
+    "button": "Find Your Way"
+  }
+}

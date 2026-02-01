@@ -1,0 +1,166 @@
+.orqa__img {
+    position: relative;
+    left: 60px;
+    width: 450px;
+    z-index: 2;
+}
+
+.oldi__img {
+    position: relative;
+    z-index: 3;
+    left: 20px;
+    border: 1px solid black;
+    width: 200px;
+    top: -140px;
+    border-radius: 10px;
+}
+
+.figure__title {
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 157%;
+    letter-spacing: 0%;
+    color: #01996D;
+    margin-bottom: 30px;
+}
+
+.figure__text {
+    font-family: "gidole";
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 157%;
+    letter-spacing: 0%;
+    margin-bottom: 30px;
+    color: #484848;
+}
+
+.figure__btn {
+    font-family: "gidole";
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    color: white;
+    background: #01996D;
+    padding: 10px 25px;
+    transition: 0.5s ease-in-out;
+    border-radius: 5px;
+}
+
+.figure__btn:hover {
+    background: #00c78e;
+}
+
+.figure__list {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.figure__item {
+    margin-left: 100px;
+    padding-bottom: 200px;
+}
+
+.footer {
+    background: #245852;
+    height: 400px;
+}
+
+.footer__link {
+    font-family: "gidole";
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-size: 25px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: white;
+}
+
+.footer__title {
+    color: white;
+    font-family: "gidole";
+    font-weight: 900;
+    margin-bottom: 40px;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.footer__item{
+    line-height: 65px;
+}
+
+.footer__link:hover{
+    color: rgb(196, 195, 195);
+    cursor: pointer;
+}
+
+.footer__title:hover{
+    color: white;
+    cursor: pointer;
+}
+/* Telegram Bot Section */
+.tg {
+  padding: 60px 0;
+  background: linear-gradient(135deg, #e6fff2, #f0fff7);
+}
+
+.tg__card {
+  max-width: 520px;
+  margin: auto;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 128, 0, 0.15);
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.tg__title {
+  font-size: 28px;
+  color: #0f5132;
+  margin-bottom: 16px;
+}
+
+.tg__text {
+  font-size: 16px;
+  color: #4d7c5c;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.tg__status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #198754;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background: #22c55e;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #22c55e;
+}
+
+.tg__btn {
+  background: #16a34a;
+  color: #fff;
+  padding: 14px 32px;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tg__btn:hover {
+  background: #15803d;
+  transform: translateY(-2px);
+}
